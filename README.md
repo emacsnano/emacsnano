@@ -1,14 +1,14 @@
 # Hi there 👋 I'm Owen
 
-**Computer Engineering Student | IoT Developer | Aspiring AI & Data Engineer**
+**Information Technology Student | IoT Developer | Aspiring AI & Data Engineer**
 
-I'm a Computer Engineering student from Singapore passionate about building intelligent embedded systems, IoT applications, and data-driven software. I enjoy combining hardware and software to solve real-world problems and am continuously expanding my skills in cloud computing, networking, cybersecurity, and AI.
+I'm a Information Technology student from Singapore passionate about building intelligent embedded systems, IoT applications, and data-driven software. I enjoy combining hardware and software to solve real-world problems and am continuously expanding my skills in cloud computing, networking, cybersecurity, and AI.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 Polytechnic student pursuing Computer Engineering
+* 🎓 Polytechnic student pursuing Information Technology
 * 🔧 9 months of industry experience in Industrial IoT
 * 🌱 Currently learning:
 
@@ -70,35 +70,6 @@ I'm a Computer Engineering student from Singapore passionate about building inte
 
 ---
 
-## 📂 Featured Projects
-
-### Smart Toilet Monitoring System
-
-IoT-based smart washroom monitoring solution using ESP8266, CubeCell LoRaWAN devices, MQTT, PostgreSQL, and Node-RED dashboards.
-
-**Technologies**
-
-* ESP8266
-* LoRaWAN
-* MQTT
-* PostgreSQL
-* Node-RED
-* Ubuntu Linux
-
----
-
-### Industrial IoT Device Diagnostics
-
-Developed and troubleshot industrial embedded systems involving LTE modems, UART communication, COM ports, and Linux networking.
-
----
-
-### Embedded PCB Design
-
-Designed custom PCB schematics and hardware integrations for embedded sensor systems using KiCad.
-
----
-
 ## 📜 Certifications
 
 * UIUC IoT Specialization (Coursera)
@@ -119,9 +90,6 @@ Designed custom PCB schematics and hardware integrations for embedded sensor sys
 ---
 
 ## 📈 GitHub Stats
-
-<!-- Replace YOUR_USERNAME with your GitHub username -->
-
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=emacsnano\&show_icons=true\&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=emacsnano\&layout=compact\&hide_border=true)
