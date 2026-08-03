@@ -27,46 +27,39 @@ I'm a Information Technology student from Singapore passionate about building in
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-### Programming Languages
+**Core**
 
-* Python
-* C++
-* C
-* SQL
-* JavaScript
-* HTML & CSS
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,mongodb,firebase,redux,tailwind,sass,html,css,python,git,github,vercel,figma" alt="core stack"/>
+</p>
 
-### Embedded & IoT
+**AI / LLMs**
 
-* ESP8266
-* ESP32
-* Arduino
-* LoRaWAN
-* MQTT
-* DHT22 Sensors
-* IR Communication
-* UART / I2C / SPI
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel%20AI%20SDK-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+</p>
 
-### Software & Tools
+**Blockchain / Web3**
 
-* Git & GitHub
-* Linux (Ubuntu)
-* Docker
-* Node-RED
-* PostgreSQL
-* VS Code
-* Arduino IDE
-* KiCad
-
-### Networking
-
-* TCP/IP
-* LTE/4G Modems
-* Serial Communication
-* Network Troubleshooting
-* MQTT Messaging
+<p>
+  <img src="https://skillicons.dev/icons?i=solidity" alt="solidity"/>
+  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Ethers.js-29ABE2?style=for-the-badge&logo=ethereum&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wagmi-160F25?style=for-the-badge&logo=wagmi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RainbowKit-032463?style=for-the-badge&logo=rainbow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MetaMask-F6851B?style=for-the-badge&logo=metamask&logoColor=white"/>
+</p>
 
 ---
 
@@ -89,13 +82,6 @@ I'm a Information Technology student from Singapore passionate about building in
 
 ---
 
-## 📈 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=emacsnano\&show_icons=true\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=emacsnano\&layout=compact\&hide_border=true)
-
----
-
 ## 🤝 Connect With Me
 
 * GitHub: https://github.com/emacsnano
@@ -103,4 +89,4 @@ I'm a Information Technology student from Singapore passionate about building in
 
 ---
 
-> *"Always learning. Always building."*
+<p align="center"><em>⚡ "Always learning. Always building."</em></p>
