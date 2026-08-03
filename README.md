@@ -4,7 +4,31 @@
 
 I'm a Information Technology student from Singapore passionate about building intelligent embedded systems, IoT applications, and data-driven software. I enjoy combining hardware and software to solve real-world problems and am continuously expanding my skills in cloud computing, networking, cybersecurity, and AI.
 
----
+<div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/owen-yap1/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/emacsnano" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:zexphr1219@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=emacsnano&label=👁️+Profile+Views&color=7c3aed&style=for-the-badge"/>
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/emacsnano?label=🤝+Followers&style=for-the-badge&color=06b6d4&logo=github&logoColor=white"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/🟢_Open_To_Work-Internship_%7C_Full--Time-22c55e?style=for-the-badge"/>
+</p>
+</div>
+
+* Portfolio Website: https://emacsnano.github.io/Website/index.html
 
 ## 🚀 About Me
 
@@ -25,13 +49,6 @@ I'm a Information Technology student from Singapore passionate about building in
   * Full-Stack Development
   * Cybersecurity
 
----
-
-## 🤝 My Socials
-
-* GitHub: https://github.com/emacsnano
-* LinkedIn: https://linkedin.com/in/owen_yap1
-* Portfolio Website: https://emacsnano.github.io/Website/index.html
 ---
 
 ### 💼 Hire Me / Work with me
@@ -89,6 +106,5 @@ I'm available for select freelance & consulting work. If you're building somethi
 
 ![](https://github-readme-activity-graph.vercel.app/graph?username=emacsnano&theme=tokyo-night)
 ![](https://github-profile-trophy.vercel.app/?username=emacsnano&theme=tokyonight&no-frame=true&row=1)
-![](https://komarev.com/ghpvc/?username=emacsnano&style=for-the-badge)
 
 <p align="center"><em>⚡ "Always learning. Always building."</em></p>
