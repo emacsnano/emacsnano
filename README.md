@@ -27,11 +27,11 @@ I'm a Information Technology student from Singapore passionate about building in
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 My Socials
 
 * GitHub: https://github.com/emacsnano
 * LinkedIn: https://linkedin.com/in/owen_yap1
-
+* Portfolio Website: https://emacsnano.github.io/Website/index.html
 ---
 
 ### 💼 Hire Me / Work with me
@@ -84,12 +84,6 @@ I'm available for select freelance & consulting work. If you're building somethi
 ## Github Contribution Snake Game
 
 ![](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
-
-## GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=emacsnano&show_icons=true&theme=tokyonight&hide_border=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=emacsnanoE&theme=tokyonight&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=emacsnano&layout=compact&theme=tokyonight&hide_border=true)
 
 ## Contribution Graph
 
