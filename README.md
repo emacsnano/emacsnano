@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Owen
 
-**Information Technology Student | IoT Developer | Aspiring AI & Data Engineer**
+**Full-Stack Web Development . Data Science & Analytics . Embedded Systems . Artificial Intelligence**
 
 I'm a Information Technology student from Singapore passionate about building intelligent embedded systems, IoT applications, and data-driven software. I enjoy combining hardware and software to solve real-world problems and am continuously expanding my skills in cloud computing, networking, cybersecurity, and AI.
 
@@ -22,8 +22,6 @@ I'm a Information Technology student from Singapore passionate about building in
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=emacsnano&label=👁️+Profile+Views&color=7c3aed&style=for-the-badge"/>
   &nbsp;
-  <img src="https://img.shields.io/github/followers/emacsnano?label=🤝+Followers&style=for-the-badge&color=06b6d4&logo=github&logoColor=white"/>
-  &nbsp;
   <img src="https://img.shields.io/badge/🟢_Open_To_Work-Internship_%7C_Full--Time-22c55e?style=for-the-badge"/>
 </p>
 </div>
@@ -33,21 +31,9 @@ I'm a Information Technology student from Singapore passionate about building in
 ## 🚀 About Me
 
 * 🎓 Polytechnic student pursuing Information Technology
-* 🔧 9 months of industry experience in Industrial IoT
-* 🌱 Currently learning:
-
-  * Artificial Intelligence
-  * Data Analytics
-  * Cloud Computing
-  * Embedded Linux
-* 💡 Interested in:
-
-  * Internet of Things (IoT)
-  * Embedded Systems
-  * Computer Vision
-  * Machine Learning
-  * Full-Stack Development
-  * Cybersecurity
+* 🔧 9 months of industry experience in Industrial IoT (Internship)
+* 🌱 Currently learning: Artificial Intelligence, Data Science & Analytics, Cloud Computing, Embedded Systems
+* 💡 Interested in: Computer Vision, Machine Learning, Full-Stack Development, Cybersecurity
 
 ---
 
@@ -83,10 +69,10 @@ I'm available for select freelance & consulting work. If you're building somethi
 
 ## 📜 Certifications
 
-* UIUC IoT Specialization (Coursera)
-* Google Cybersecurity Professional Certificate
-* DataCamp SQL Certificate
-* DataCamp Python Certificate
+* University of California, Irvine - Internet of Things (IOT) Professional Certificate
+* Google - AI, Cybersecurity, Data Analytics, Project Management Professional Certificates
+* DataCamp - Data Engineer, Associate in SQL Certificate of Accomplishment
+* University of London - Full Stack Web Development Professional Certificate
 
 ---
 
