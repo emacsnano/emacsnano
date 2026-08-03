@@ -80,13 +80,35 @@ I'm a Information Technology student from Singapore passionate about building in
 * Strengthen full-stack development skills
 * Continue learning cloud technologies
 
----
+## Github Contribution Snake Game
+
+![](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
 
 ## 🤝 Connect With Me
 
 * GitHub: https://github.com/emacsnano
 * LinkedIn: https://linkedin.com/in/owen_yap1
 
----
+## GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+
+
+## Contribution Graph
+
+![](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)
+
+
+## Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1)
+
+## Visitor Count
+
+![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge)
 
 <p align="center"><em>⚡ "Always learning. Always building."</em></p>
