@@ -32,6 +32,16 @@ I'm a Information Technology student from Singapore passionate about building in
 * GitHub: https://github.com/emacsnano
 * LinkedIn: https://linkedin.com/in/owen_yap1
 
+---
+
+### 💼 Hire Me / Work with me
+
+I'm available for select freelance & consulting work. If you're building something interesting, let's talk.
+
+- 🛠 **Freelance builds** — full-stack web apps with React, Next.js, Node, MongoDB, Firebase, Tailwind.
+- 🎨 **UI / product engineering** — clean, animated, production-ready interfaces (Framer Motion, shadcn/ui).
+- 🤖 **AI-powered features** — integrating LLMs, AI SDK, Vercel AI Gateway into real products.
+
 ## 🛠️ Tech Stack
 
 **Core**
@@ -78,11 +88,8 @@ I'm a Information Technology student from Singapore passionate about building in
 ## GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=emacsnano&show_icons=true&theme=tokyonight&hide_border=true)
-
 ![](https://github-readme-streak-stats.herokuapp.com/?user=emacsnanoE&theme=tokyonight&hide_border=true)
-
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=emacsnano&layout=compact&theme=tokyonight&hide_border=true)
-
 
 ## Contribution Graph
 
