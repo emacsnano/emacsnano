@@ -88,9 +88,4 @@ I'm available for select freelance & consulting work. If you're building somethi
 
 ![](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
 
-## Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=emacsnano&theme=tokyo-night)
-![](https://github-profile-trophy.vercel.app/?username=emacsnano&theme=tokyonight&no-frame=true&row=1)
-
 <p align="center"><em>⚡ "Always learning. Always building."</em></p>
